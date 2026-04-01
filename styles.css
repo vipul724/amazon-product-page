@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.title {
+    font-weight: lighter;
+}
+
+.main-img {
+    width: 350px;
+    box-shadow: 0px 2px 5px lightgray; 
+}
+
+.main-page {
+    display: flex;
+    padding: 20px;
+    gap: 40px;
+}
+
+.breadcrumb {
+    color: #565959;
+    font-size: small;
+}
+
+.product-info {
+    width: 780px;
+    font-size: 18px;
+}
+
+.author-link {
+    color: #007185;
+}
+
+.rating-img {
+    width: 150px;
+}
+
+
